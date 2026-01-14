@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hapikupkeyks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+.card {
+  display: flex;
+  align-items: center;  /* vertically center */
+  gap: 20px;            /* space between image and text */
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd; /* optional border */
+  border-radius: 8px;      /* rounded corners */
+  background: #fff;        /* white background */
+}
+
+.card img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;  /* prevent shrinking */
+}
+
+.card-text {
+  flex: 1;  /* take remaining space */
+}
+  </style>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#products">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+
+  <section class="products" id="products">
+    <h2>Your order</h2>
+
+ 
+
+    <div class="card">
+        <h3>Banana Bread</h3>
+        <p class="price" data-price="250">₱250.00</p>
+      
+        <!-- Quantity selector -->
+        <div class="qty">
+          <button onclick="changeQty('banana', -1)">−</button>
+          <span id="qty-banana">0</span>
+          <button onclick="changeQty('banana', 1)">+</button>
+        </div>
+      
+        <!-- Order button -->
+        <a href="#" class="grab-btn" onclick="orderNow('Banana Bread','banana')">Order Now</a>
+      </div>
+      
+      <!-- Section to show the cart/order -->
+      <section class="cart">
+        <h2>Your Order</h2>
+        <p id="cart-list">No items yet.</p>
+        <h3>Total: ₱<span id="total">0</span></h3>
+      </section>
+      
+      
+
+      
+
+
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      We’re a small family bakery focused on quality and freshness.
+      Every item is baked from scratch using real ingredients and traditional recipes.
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Facebook: Hapikupkeyks</p>
+    <p>Phone No. 0976</p>
+  </section>
+
+  <footer>
+    <p>© 2016 Hapikupkeyks</p>
+  </footer>
+
+</body>
+</html>
